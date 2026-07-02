@@ -1,0 +1,86 @@
+# Core Django
+Django==4.2.11
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+
+# Database
+psycopg2-binary==2.9.9
+django-redis==5.4.0
+
+# Celery
+celery==5.3.6
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+redis==5.0.1
+
+# Elasticsearch
+elasticsearch==8.12.0
+django-elasticsearch-dsl==8.0
+django-elasticsearch-dsl-drf==0.22.5
+
+# API Documentation
+drf-yasg==1.21.7
+
+# CORS
+django-cors-headers==4.3.1
+
+# Image Processing
+Pillow==10.2.0
+
+# Phone Numbers
+django-phonenumber-field==7.3.0
+phonenumbers==8.13.29
+
+# Countries
+django-countries==7.5.1
+
+# Hierarchical Data
+django-mptt==0.16.0
+
+# Import/Export
+django-import-export==3.3.7
+
+# Audit Logging
+django-auditlog==2.3.0
+
+# File Processing
+python-magic==0.4.27
+openpyxl==3.1.2
+PyPDF2==3.0.1
+
+# PDF Generation
+reportlab==4.0.9
+WeasyPrint==60.2
+
+# WebSocket (Channels)
+channels==4.0.0
+channels-redis==4.2.0
+daphne==4.0.0
+
+# Email
+django-templated-mail==1.1.1
+
+# SMS
+requests==2.31.0
+
+# Utilities
+python-decouple==3.8
+python-dotenv==1.0.1
+
+# Testing
+pytest==7.4.4
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# Development
+django-debug-toolbar==4.2.0
+ipython==8.20.0
+
+# Production
+gunicorn==21.2.0
+
+# Code Quality
+black==24.1.1
+flake8==7.0.0
+isort==5.13.2
